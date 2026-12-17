@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <title>STREET RACER</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="game">
+    <header class="hud">
+      <div>SCORE <span id="score">0</span></div>
+      <div>BEST <span id="best">0</span></div>
+      <div>COINS <span id="coins">0</span></div>
+    </header>
+
+    <canvas id="road"></canvas>
+
+    <section id="overlay">
+      <h1>STREET RACER</h1>
+      <p>Dodge traffic. Collect coins. Beat your record!</p>
+      <button id="start">START RACE</button>
+    </section>
+
+    <footer class="controls">
+      <button id="left">◀</button>
+      <button id="right">▶</button>
+    </footer>
+  </main>
+  <script src="./game.js"></script>
+</body>
+</html>
